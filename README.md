@@ -178,18 +178,22 @@ class MuhammedRishad:
         <img src="https://img.shields.io/badge/GitHub-View_source-181717?style=for-the-badge&logo=github&logoColor=white" alt="ProDine POS on GitHub" />
       </a>
     </td>
-    <td width="33%" valign="top" align="center">
-      <h3>🧠 DataNova AI</h3>
-      <b>Next-Gen AI Data Preparation Platform</b>
-      <p>An intelligent data preparation platform that streamlines data cleaning, transformation, and analysis workflows using AI.</p>
-      <p>
-        <img src="https://img.shields.io/badge/AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="AI" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Data_Science-150458?style=flat-square&logo=pandas&logoColor=white" alt="Data Science" />
-      </p>
-      <a href="https://github.com/MrishadK/datanovaai">
-        <img src="https://img.shields.io/badge/GitHub-View_source-181717?style=for-the-badge&logo=github&logoColor=white" alt="DataNova AI on GitHub" />
-      </a>
+<td width="33%" valign="top" align="center">
+  <h3>⚡ Smart Solar & Grid</h3>
+  <b>IoT Energy Monitoring & Control System</b>
+  <p>
+    An intelligent IoT-based energy management system for residential solar installations, featuring real-time solar generation and battery monitoring, energy analytics, smart alerts, and remote device control.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+    <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+    <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+    <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+  </p>
+  <a href="https://github.com/MrishadK/smart-energy-management-system">
+    <img src="https://img.shields.io/badge/GitHub-View_source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Smart Solar & Grid on GitHub" />
+  </a>
+</td>
     </td>
   </tr>
 </table>
